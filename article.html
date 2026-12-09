@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    
+    <!-- Dynamic SEO tags (filled by JS) -->
+    <title>Fumigo | Expert Pest Control Insights</title>
+    <meta name="description" content="Read professional pest control articles for Kitengela, Athi River, Syokimau, Yukos & Chuna. Eco-friendly, same-day services.">
+    <meta name="keywords" content="pest control, bedbug fumigation, cockroach extermination, Kitengela, Athi River, Syokimau">
+    <meta name="author" content="Fumigo Fumigators">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://fumigo.co.ke/article.html">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Fumigo Pest Control Blog">
+    <meta property="og:description" content="Expert advice on bedbugs, cockroaches, rats, and more. Eco-friendly solutions for your home.">
+    <meta property="og:image" content="https://fumigo.co.ke/image.png">
+    <meta property="og:url" content="https://fumigo.co.ke/article.html">
+    <meta property="og:site_name" content="Fumigo Fumigators">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Fumigo Pest Control Blog">
+    <meta name="twitter:description" content="Professional, eco-friendly pest control articles for Kenyan homes.">
+    <!-- Favicon (Using your local image.png) -->
+    <link rel="icon" href="image.png" type="image/png">
+    <link rel="apple-touch-icon" href="image.png">
+    <!-- Preconnect for faster loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Critical inline styles (minimal, rest loaded later) -->
+    <style>
+        /* Base styles (matches blog.css for consistency) */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Jost', sans-serif; }
+        body { background-color: #fafbfc; color: #1e2f3e; line-height: 1.5; }
+        :root { --primary: #0f5c4b; --primary-light: #e0f0ec; --accent: #d4af37; --text-soft: #4d6272; --shadow-sm: 0 8px 20px rgba(0,40,30,0.06); }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+        
+        /* Navbar */
+        .navbar { position: sticky; top: 0; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); padding: 1rem 0; z-index: 999; border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; padding: 0 24px; }
+        .logo a { font-size: 1.9rem; font-weight: 600; color: var(--primary); text-decoration: none; }
+        .logo span { font-weight: 300; font-size: 1rem; }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { text-decoration: none; color: #1e2f3e; font-weight: 500; transition: 0.2s; }
+        .nav-links a.active, .nav-links a:hover { color: var(--primary); border-bottom: 2px solid var(--primary); }
+        .hamburger { display: none; font-size: 2rem; cursor: pointer; color: var(--primary); }
+        @media (max-width: 768px) { .nav-links { display: none; position: absolute; top: 70px; left: 0; width: 100%; background: white; flex-direction: column; text-align: center; padding: 2rem 0; gap: 1.5rem; box-shadow: 0 10px 20px rgba(0,0,0,0.1); } .nav-links.active { display: flex; } .hamburger { display: block; } }
+        
+        /* Article styles */
+        .article-header { padding: 2rem 0 0.5rem; }
+        .article-header h1 { font-size: 2.5rem; color: var(--primary); margin-bottom: 0.75rem; line-height: 1.2; }
+        .meta { color: var(--text-soft); margin-bottom: 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.9rem; }
+        .featured-img { width: 100%; max-height: 450px; object-fit: cover; border-radius: 28px; margin: 1rem 0 2rem; box-shadow: var(--shadow-sm); }
+        .article-content { font-size: 1.1rem; line-height: 1.7; color: #2c3e44; }
+        .article-content h2 { color: var(--primary); margin: 1.8rem 0 1rem; font-size: 1.8rem; }
+        .article-content h3 { color: var(--primary); margin: 1.5rem 0 0.75rem; }
+        .article-content p { margin-bottom: 1.2rem; }
+        .article-content ul, .article-content ol { margin: 1rem 0 1rem 2rem; }
+        .article-content li { margin-bottom: 0.5rem; }
+        .article-content a { color: var(--primary); text-decoration: underline; }
+        .back-link { display: inline-block; margin: 2rem 0 1rem; color: var(--primary); font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--primary); padding-bottom: 2px; }
+        
+        /* Related posts */
+        .related-section { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #e0e9e5; }
+        .related-section h3 { font-size: 1.8rem; color: var(--primary); margin-bottom: 1.5rem; }
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+        .related-card { background: white; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-sm); transition: transform 0.2s; }
+        .related-card:hover { transform: translateY(-4px); }
+        .related-card img { width: 100%; height: 140px; object-fit: cover; }
+        .related-card .info { padding: 1rem; }
+        .related-card h4 { font-size: 1.1rem; color: var(--primary); margin-bottom: 0.5rem; }
+        .related-card p { font-size: 0.9rem; color: var(--text-soft); }
+        
+        /* Share buttons */
+        .share-buttons { display: flex; gap: 1rem; margin: 1.5rem 0; flex-wrap: wrap; }
+        .share-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; border-radius: 40px; background: #f0f0f0; color: #333; text-decoration: none; font-size: 0.9rem; transition: 0.2s; }
+        .share-btn:hover { opacity: 0.8; }
+        .share-wa { background: #25d366; color: white; }
+        .share-fb { background: #1877f2; color: white; }
+        .share-tw { background: #1da1f2; color: white; }
+        .share-li { background: #0077b5; color: white; }
+        
+        /* Loading spinner */
+        .loader { text-align: center; padding: 3rem; }
+        .loader i { font-size: 2.5rem; color: var(--primary); animation: spin 1s linear infinite; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        
+        footer { background: #142b24; color: white; padding: 2rem 0; margin-top: 3rem; text-align: center; }
+        footer a { color: var(--accent); text-decoration: none; }
+        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; z-index: 99; box-shadow: 0 4px 12px rgba(0,0,0,0.15); transition: 0.2s; }
+        .whatsapp-float:hover { transform: scale(1.05); background: #128C7E; }
+        
+        @media (max-width: 700px) {
+            .article-header h1 { font-size: 1.9rem; }
+            .featured-img { max-height: 250px; }
+            .meta { flex-direction: column; gap: 0.3rem; }
+        }
+    </style>
+</head>
+<body>
+    <a href="https://wa.me/254723562484?text=Hello%20Fumigo!%20I%20read%20your%20article%20and%20need%20pest%20control%20help." class="whatsapp-float" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="/">Fumigo<span>®</span></a></div>
+            <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+            <div class="nav-links" id="navLinks">
+                <a href="/">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="blog.html" class="active">Journal</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" id="articleContainer">
+        <div class="loader" id="loader"><i class="fas fa-spinner"></i> Loading article...</div>
+        <div id="articleContentWrapper" style="display: none;"></div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="currentYear"></span> Fumigo Fumigators. All rights reserved. | <a href="privacy.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script src="blog-data.js"></script>
+    <script>
+        (function() {
+            // Helper: get URL parameter
+            function getUrlParam(name) {
+                const params = new URLSearchParams(window.location.search);
+                return params.get(name);
+            }
+
+            const postId = parseInt(getUrlParam('id'));
+            const loader = document.getElementById('loader');
+            const wrapper = document.getElementById('articleContentWrapper');
+
+            if (!postId || isNaN(postId)) {
+                loader.innerHTML = '<p style="text-align:center;">❌ No article selected. <a href="blog.html">Browse all articles</a></p>';
+                return;
+            }
+
+            if (typeof blogPosts === 'undefined') {
+                loader.innerHTML = '<p style="text-align:center;">⚠️ Blog data not loaded. Please check that blog-data.js exists.</p>';
+                return;
+            }
+
+            const post = blogPosts.find(p => p.id === postId);
+            if (!post) {
+                loader.innerHTML = '<p style="text-align:center;">🔍 Article not found. <a href="blog.html">Return to blog</a></p>';
+                return;
+            }
+
+            // ---- Update SEO tags dynamically ----
+            document.title = `${post.title} | Fumigo Pest Control`;
+            const metaDesc = document.querySelector('meta[name="description"]');
+            if (metaDesc) metaDesc.setAttribute('content', post.excerpt.substring(0, 160));
+            
+            // Open Graph updates
+            let ogTitle = document.querySelector('meta[property="og:title"]');
+            if (ogTitle) ogTitle.setAttribute('content', post.title);
+            let ogDesc = document.querySelector('meta[property="og:description"]');
+            if (ogDesc) ogDesc.setAttribute('content', post.excerpt.substring(0, 200));
+            let ogImage = document.querySelector('meta[property="og:image"]');
+            if (ogImage) ogImage.setAttribute('content', post.image);
+            let ogUrl = document.querySelector('meta[property="og:url"]');
+            if (ogUrl) ogUrl.setAttribute('content', window.location.href);
+            
+            // Twitter Card
+            let twTitle = document.querySelector('meta[name="twitter:title"]');
+            if (twTitle) twTitle.setAttribute('content', post.title);
+            let twDesc = document.querySelector('meta[name="twitter:description"]');
+            if (twDesc) twDesc.setAttribute('content', post.excerpt.substring(0, 200));
+            
+            // ---- Structured Data (Article Schema) ----
+            const schema = {
+                "@context": "https://schema.org",
+                "@type": "Article",
+                "headline": post.title,
+                "description": post.excerpt,
+                "image": post.image,
+                "datePublished": post.date,
+                "dateModified": post.date,
+                "author": {
+                    "@type": "Organization",
+                    "name": "Fumigo Fumigators"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Fumigo Fumigators",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://fumigo.co.ke/image.png"
+                    }
+                },
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": window.location.href
+                }
+            };
+            const scriptSchema = document.createElement('script');
+            scriptSchema.type = 'application/ld+json';
+            scriptSchema.text = JSON.stringify(schema);
+            document.head.appendChild(scriptSchema);
+
+            // ---- Build the article HTML ----
+            const articleHTML = `
+                <div class="article-header">
+                    <h1>${escapeHtml(post.title)}</h1>
+                    <div class="meta">
+                        <span><i class="far fa-calendar"></i> ${post.date}</span>
+                        <span><i class="far fa-clock"></i> ${post.readTime}</span>
+                        <span><i class="fas fa-map-marker-alt"></i> ${escapeHtml(post.location)}</span>
+                        <span><i class="fas fa-tag"></i> ${escapeHtml(post.category)}</span>
+                    </div>
+                </div>
+                <img class="featured-img" src="${post.image}" alt="${escapeHtml(post.title)}" loading="lazy" onerror="this.src='https://placehold.co/800x400?text=Image+Not+Found'">
+                <div class="article-content">
+                    ${post.content}
+                </div>
+                <div class="share-buttons">
+                    <a href="https://wa.me/?text=${encodeURIComponent(post.title + ' - ' + window.location.href)}" class="share-btn share-wa" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(window.location.href)}" class="share-btn share-fb" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+                    <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(window.location.href)}" class="share-btn share-tw" target="_blank"><i class="fab fa-twitter"></i> Twitter</a>
+                    <a href="https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(window.location.href)}" class="share-btn share-li" target="_blank"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                </div>
+                <a href="blog.html" class="back-link">← Back to all articles</a>
+                <div class="related-section" id="relatedSection"></div>
+            `;
+            
+            wrapper.innerHTML = articleHTML;
+            wrapper.style.display = 'block';
+            loader.style.display = 'none';
+
+            // ---- Load related posts (same location, different category) ----
+            const relatedPosts = blogPosts.filter(p => p.id !== post.id && p.location === post.location).slice(0, 3);
+            if (relatedPosts.length > 0) {
+                let relatedHtml = `<h3>📖 You might also like</h3><div class="related-grid">`;
+                relatedPosts.forEach(rel => {
+                    relatedHtml += `
+                        <div class="related-card">
+                            <img src="${rel.image}" alt="${escapeHtml(rel.title)}" loading="lazy" onerror="this.src='https://placehold.co/300x150?text=No+Image'">
+                            <div class="info">
+                                <h4>${escapeHtml(rel.title)}</h4>
+                                <p>${escapeHtml(rel.excerpt.substring(0, 80))}...</p>
+                                <a href="article.html?id=${rel.id}" style="color: var(--primary); font-weight: 500;">Read more →</a>
+                            </div>
+                        </div>
+                    `;
+                });
+                relatedHtml += `</div>`;
+                document.getElementById('relatedSection').innerHTML = relatedHtml;
+            }
+
+            // ---- Small utility to escape HTML ----
+            function escapeHtml(str) {
+                if (!str) return '';
+                return str.replace(/[&<>]/g, function(m) {
+                    if (m === '&') return '&amp;';
+                    if (m === '<') return '&lt;';
+                    if (m === '>') return '&gt;';
+                    return m;
+                }).replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, function(c) {
+                    return c;
+                });
+            }
+        })();
+
+        // Mobile nav toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        if (hamburger) {
+            hamburger.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => navLinks.classList.remove('active'));
+            });
+        }
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
