@@ -1,6 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+  // Legacy redirect: article.html?id=X -> static blog article
+  // Runs before <body> renders, so old links don't flash blank.
+  (function () {
+    try {
+      var id = new URLSearchParams(location.search).get("id");
+      if (!id) return;
+      var map = {
+        "1":  "/blogs/article-01-how-to-identify-bedbugs.html",
+        "2":  "/blogs/article-02-what-causes-bedbug-infestations.html",
+        "3":  "/blogs/article-03-bedbug-fumigation-cost-kenya.html",
+        "4":  "/blogs/article-04-signs-of-cockroach-infestation.html",
+        "5":  "/blogs/article-05-signs-of-rats-and-mice-in-residential-buildings.html",
+        "6":  "/blogs/article-06-why-cockroaches-keep-coming-back-kitchen.html",
+        "7":  "/blogs/article-07-identify-termite-damage-residential-property.html",
+        "8":  "/blogs/article-08-prevent-pest-infestations-rental-apartments-kenya.html",
+        "9":  "/blogs/article-09-how-to-choose-pest-control-company-kenya.html",
+        "10": "/blogs/article-10-what-happens-professional-pest-control-assessment-kenya.html",
+        "11": "/blogs/article-11-what-determines-cost-pest-control-kenya.html",
+        "12": "/blogs/article-12-prepare-home-before-pest-control-appointment-kenya.html",
+        "13": "/blogs/article-13-questions-to-ask-pest-control-company-kenya.html",
+        "14": "/blogs/article-14-pest-management-landlords-property-managers-kenya.html",
+        "15": "/blogs/article-15-pest-management-small-commercial-businesses-kenya.html",
+        "16": "/blogs/article-16-prevent-rodent-infestations-businesses-kenya.html",
+        "17": "/blogs/article-17-keep-rats-and-mice-out-of-kitchen-kenya.html",
+        "18": "/blogs/article-18-what-to-expect-professional-bedbug-treatment-kenya.html",
+        "19": "/blogs/article-19-what-to-expect-professional-cockroach-treatment-kenya.html",
+        "20": "/blogs/article-20-prevent-cockroach-infestations-rental-apartments-kenya.html"
+      };
+      if (map[id]) { location.replace(map[id]); return; }
+      // Unknown legacy id -> blog index
+      location.replace("/blog.html");
+    } catch (e) { /* URLSearchParams unsupported; leave page as-is */ }
+  })();
+</script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     
